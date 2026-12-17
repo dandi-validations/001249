@@ -1,0 +1,44 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-17 13:56:41,619 [    INFO] Validating 12 files
+2026-12-17 13:56:52,092 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:56:52,119 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:56:52,350 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:56:52,567 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:56:52,705 [    INFO] [1/12] sub-Sniff-1/sub-Sniff-1_ses-20230109T111346_image.nwb: 6 issues
+2026-12-17 13:56:52,754 [    INFO] [2/12] sub-Ejaculation-1/sub-Ejaculation-1_ses-20230109T173757_image.nwb: 6 issues
+2026-12-17 13:56:52,910 [    INFO] [3/12] sub-Mount-5/sub-Mount-5_ses-20240207T151031_image.nwb: 6 issues
+2026-12-17 13:56:52,929 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:56:52,960 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:56:53,185 [    INFO] [4/12] sub-Mount-4/sub-Mount-4_ses-20240207T170345_image.nwb: 6 issues
+2026-12-17 13:56:53,654 [    INFO] [5/12] sub-Ejaculation-2/sub-Ejaculation-2_ses-20230109T151851_image.nwb: 6 issues
+2026-12-17 13:56:53,669 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:56:53,669 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-17 13:56:53,713 [    INFO] [6/12] sub-Mount-2/sub-Mount-2_ses-20240207T184345_image.nwb: 6 issues
+2026-12-17 13:56:54,185 [    INFO] [7/12] sub-Ejaculation-5/sub-Ejaculation-5_ses-20230615T162906_image.nwb: 6 issues
+2026-12-17 13:56:54,266 [    INFO] [8/12] sub-Mount-1/sub-Mount-1_ses-20240207T211748_image.nwb: 6 issues
+2026-12-17 13:56:54,676 [    INFO] [9/12] sub-Sniff-2/sub-Sniff-2_ses-20221207T172012_image.nwb: 6 issues
+2026-12-17 13:56:55,152 [    INFO] [10/12] sub-Ejaculation-4/sub-Ejaculation-4_ses-20230614T173548_image.nwb: 6 issues
+2026-12-17 13:56:55,338 [    INFO] [11/12] sub-Mount-3/sub-Mount-3_ses-20240207T180331_image.nwb: 6 issues
+2026-12-17 13:56:55,340 [    INFO] [12/12] sub-Ejaculation-3/sub-Ejaculation-3_ses-20221207T222015_image.nwb: 6 issues
+2026-12-17 13:56:56,549 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 84
+By severity:
+  WARNING: 72
+  INFO: 12
+By validator:
+  nwbinspector: 72
+  dandi: 12
+By standard:
+  N/A: 72
+  DANDI-LAYOUT: 12
+2026-12-17 13:56:56,550 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.56.39Z-3872.log
+2026-12-17 13:56:57,389 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.17-13.56.57Z-8344.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
